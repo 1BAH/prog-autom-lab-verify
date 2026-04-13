@@ -2,10 +2,10 @@
   "modelCheckResultList": [
     {
       "backwardTransitions": [],
-      "probability": 0.125,
+      "probability": 0.97027425,
       "expectedMessages": 3.0,
       "id": 0,
-      "epochTimestamp": 1644362712779
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -15,10 +15,10 @@
           -1
         ]
       ],
-      "probability": 0.1428571343421936,
-      "expectedMessages": 3.4285712242126465,
-      "id": 234698513,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9702749777056875,
+      "expectedMessages": 3.0000022499999996,
+      "id": 2046562095,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -28,10 +28,10 @@
           -1
         ]
       ],
-      "probability": 0.14285707473754883,
-      "expectedMessages": 3.4285707473754883,
-      "id": 1121172875,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9704190634318124,
+      "expectedMessages": 3.0004477945511248,
+      "id": 1342443276,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -41,10 +41,10 @@
           -1
         ]
       ],
-      "probability": 0.1428571343421936,
-      "expectedMessages": 3.4285712242126465,
-      "id": 649734728,
-      "epochTimestamp": 1644362712779
+      "probability": 0.970346298212245,
+      "expectedMessages": 3.000222766539187,
+      "id": 769287236,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -54,10 +54,10 @@
           -1
         ]
       ],
-      "probability": 0.14285707473754883,
-      "expectedMessages": 3.42857027053833,
-      "id": 1595953398,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9848257427200288,
+      "expectedMessages": 3.044991943677834,
+      "id": 1587487668,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -67,10 +67,10 @@
           -1
         ]
       ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999992847442627,
-      "id": 998351292,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9703227661381856,
+      "expectedMessages": 3.0001500075001246,
+      "id": 1199823423,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -80,10 +80,10 @@
           -1
         ]
       ],
-      "probability": 0.16666650772094727,
-      "expectedMessages": 3.999998092651367,
-      "id": 1684106402,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9800245383639357,
+      "expectedMessages": 3.03014897764975,
+      "id": 932172204,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -93,64 +93,28 @@
           -1
         ]
       ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 335471116,
-      "epochTimestamp": 1644362712779
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": 1225358173,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          1,
+          0,
           0,
           -1
         ],
         [
-          0,
+          1,
           0,
           -1
         ]
       ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999961853027344,
-      "id": 1355871388,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999961853027344,
-      "id": 884433241,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999961853027344,
-      "id": 1830651911,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9704198129686706,
+      "expectedMessages": 3.0004500674999997,
+      "id": -905961925,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -161,146 +125,20 @@
         ],
         [
           0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999992847442627,
-      "id": 1233049805,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
           1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
           -1
         ]
       ],
-      "probability": 0.19999987410847098,
-      "expectedMessages": 4.799996805260889,
-      "id": 1918804915,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 570169629,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9703470260265427,
+      "expectedMessages": 3.0002250168749995,
+      "id": -1479117965,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
           0,
-          -1
-        ]
-      ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999961853027344,
-      "id": 1770907603,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.16666650772094727,
-      "expectedMessages": 3.9999961853027344,
-      "id": -1577841023,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": 2119524167,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.16666650772094727,
-      "expectedMessages": 3.999998092651367,
-      "id": -1489688019,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": 1456643991,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
           -1
         ],
         [
@@ -309,226 +147,13 @@
           -1
         ]
       ],
-      "probability": 0.16666662693023682,
-      "expectedMessages": 3.9999961853027344,
-      "id": -2049279170,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9848265386650624,
+      "expectedMessages": 3.044994357002865,
+      "id": -660917533,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": 1648086020,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.19999987410847098,
-      "expectedMessages": 4.799996805260889,
-      "id": -1961126166,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 985205844,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": -1700662606,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ]
-      ],
-      "probability": 0.19999971304787323,
-      "expectedMessages": 4.799992718035355,
-      "id": -1014907496,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": 1931424514,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.2499997615814209,
-      "expectedMessages": 5.999990463256836,
-      "id": -1612509602,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 1333822408,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 2019577518,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.19999991843590692,
-      "expectedMessages": 4.799994779898043,
-      "id": 2005606116,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.19999991843590692,
-      "expectedMessages": 4.799994779898043,
-      "id": -1343142510,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          0,
-          -1
-        ],
         [
           0,
           0,
@@ -540,158 +165,87 @@
           -1
         ]
       ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": -1940744616,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9703227661381856,
+      "expectedMessages": 3.0001500075001246,
+      "id": -1048581778,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
         [
           1,
           -1,
           -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
         ]
       ],
-      "probability": 0.19999987410847098,
-      "expectedMessages": 4.799996805260889,
-      "id": -1254989506,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9800262365604316,
+      "expectedMessages": 3.030152277775558,
+      "id": -1316232997,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
         [
           -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": 1691342504,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.19999991843590692,
-      "expectedMessages": 4.799994779898043,
-      "id": -1814580657,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
           -1,
           -1
         ]
       ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": 1882784533,
-      "epochTimestamp": 1644362712779
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": -1023047028,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          1,
           0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
           -1
         ],
         [
           0,
-          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": -1726427653,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9704911547622569,
+      "expectedMessages": 3.0006706498567493,
+      "id": 2111730512,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
           1,
+          0,
           -1
         ],
         [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
+          1,
+          1,
           -1
         ]
       ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 1219904357,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849749530288813,
+      "expectedMessages": 3.045453339998246,
+      "id": -1365036352,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           1,
-          1,
-          -1
-        ],
-        [
-          0,
           0,
           -1
         ],
@@ -701,136 +255,16 @@
           -1
         ]
       ],
-      "probability": 0.19999980993452482,
-      "expectedMessages": 4.799995176726952,
-      "id": -1465964093,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9704675940513412,
+      "expectedMessages": 3.0005978468274943,
+      "id": -1752700597,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           1,
           -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": -780208983,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -2128844269,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.2499997615814209,
-      "expectedMessages": 5.999990463256836,
-      "id": -1377811089,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 1568520921,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -2040691265,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
           -1
         ],
         [
@@ -839,16 +273,260 @@
           -1
         ]
       ],
-      "probability": 0.19999991843590692,
-      "expectedMessages": 4.799994779898043,
-      "id": -928106295,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9800245383639357,
+      "expectedMessages": 3.03014897764975,
+      "id": -2020351816,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": -1727165847,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849000145148542,
+      "expectedMessages": 3.045221537667894,
+      "id": -1938192392,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
+          -1,
+          -1
+        ],
+        [
+          0,
           1,
+          -1
+        ]
+      ],
+      "probability": 0.9703948215548382,
+      "expectedMessages": 3.000372796316503,
+      "id": 1969110659,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9800990070890231,
+      "expectedMessages": 3.0303772483723295,
+      "id": 1701459440,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": 1994645409,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9848757250229644,
+      "expectedMessages": 3.0451465320912154,
+      "id": -1507656205,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9948730570170121,
+      "expectedMessages": 3.0760575888097077,
+      "id": -1775307424,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": -1482121455,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.98007499019925,
+      "expectedMessages": 3.03030301,
+      "id": 2131995627,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": -1869785700,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -2137436919,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9704918827937746,
+      "expectedMessages": 3.0006729008641875,
+      "id": -136674689,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849757510982083,
+      "expectedMessages": 3.0454557083161022,
+      "id": 681525743,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
           -1
         ],
         [
@@ -862,16 +540,16 @@
           -1
         ]
       ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -1525708401,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9704675940513412,
+      "expectedMessages": 3.0005978468274943,
+      "id": 293861498,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -885,16 +563,16 @@
           -1
         ]
       ],
-      "probability": 0.19999987410847098,
-      "expectedMessages": 4.799996805260889,
-      "id": -839953291,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9800262365604316,
+      "expectedMessages": 3.030152277775558,
+      "id": 26210279,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -908,21 +586,113 @@
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": 2106378719,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": 319396248,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
         [
           1,
           1,
           -1
         ],
         [
-          1,
           0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.98490076432493,
+      "expectedMessages": 3.0452238560126585,
+      "id": 108369703,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9703948215548382,
+      "expectedMessages": 3.000372796316503,
+      "id": -279294542,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9800997496040399,
+      "expectedMessages": 3.0303795441610593,
+      "id": -546945761,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": -253759792,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
           -1
         ],
         [
@@ -931,13 +701,18 @@
           -1
         ]
       ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -579489731,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9848757250229644,
+      "expectedMessages": 3.0451465320912154,
+      "id": 538905890,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
         [
           1,
           -1,
@@ -946,52 +721,47 @@
         [
           1,
           1,
-          -1
-        ],
-        [
-          1,
-          0,
           -1
         ]
       ],
-      "probability": 0.19999971304787323,
-      "expectedMessages": 4.799992718035355,
-      "id": 106265379,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9948739957002172,
+      "expectedMessages": 3.0760601918976755,
+      "id": 271254671,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
           0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1242369907,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": 564440640,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          1,
-          -1,
+          0,
+          0,
           -1
         ],
         [
           1,
-          0,
+          -1,
           -1
         ],
         [
@@ -1000,15 +770,222 @@
           -1
         ]
       ],
-      "probability": 0.2499997615814209,
-      "expectedMessages": 5.999990463256836,
-      "id": -491336727,
-      "epochTimestamp": 1644362712779
+      "probability": 0.98007499019925,
+      "expectedMessages": 3.03030301,
+      "id": -116409574,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": 176776395,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -90874824,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9850492492146652,
+      "expectedMessages": 3.0456829578276405,
+      "id": -595749116,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9705396925861932,
+      "expectedMessages": 3.00082072441797,
+      "id": -983413361,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9800990070890231,
+      "expectedMessages": 3.0303772483723295,
+      "id": -1251064580,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": -957878611,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9850249504786329,
+      "expectedMessages": 3.045607927579371,
+      "id": -165212929,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9948730570170121,
+      "expectedMessages": 3.0760575888097077,
+      "id": -432864148,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": -139678179,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
           -1,
           -1
         ],
@@ -1023,10 +1000,10 @@
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": -1839972013,
-      "epochTimestamp": 1644362712779
+      "probability": 0.98007499019925,
+      "expectedMessages": 3.03030301,
+      "id": -820528393,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -1037,6 +1014,29 @@
         ],
         [
           1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": -527342424,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
           -1,
           -1
         ],
@@ -1046,18 +1046,13 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1154216903,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -794993643,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
         [
           1,
           1,
@@ -1067,155 +1062,137 @@
           0,
           -1,
           -1
-        ]
-      ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -1050927878,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
+        ],
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
           1,
           -1
         ]
       ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": -365172768,
-      "epochTimestamp": 1644362712779
+      "probability": 0.984950004352282,
+      "expectedMessages": 3.0453760530822294,
+      "id": -738368969,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
           0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
           1,
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -1713808054,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949489783992436,
+      "expectedMessages": 3.076292031747657,
+      "id": -1006020188,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
+          -1,
           -1,
           -1
         ],
         [
+          1,
+          1,
+          -1
+        ],
+        [
           0,
-          -1,
+          1,
           -1
         ]
       ],
-      "probability": 0.33333245453553106,
-      "expectedMessages": 7.999978591888151,
-      "id": -962774874,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": -712834219,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
           0,
           1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          -1,
           -1
         ]
       ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": 1983557136,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9801485107448332,
+      "expectedMessages": 3.0305303089923807,
+      "id": -1393684433,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
           -1,
           -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1625655050,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
           -1
         ],
         [
           0,
           -1,
           -1
+        ],
+        [
+          0,
+          1,
+          -1
         ]
       ],
-      "probability": 0.3333322470795112,
-      "expectedMessages": 7.999973538118485,
-      "id": -16556204,
-      "epochTimestamp": 1644362712779
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": -1100498464,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          1,
           -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -1368149683,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
           -1,
           -1
         ],
@@ -1230,10 +1207,10 @@
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -1365191490,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949241896247245,
+      "expectedMessages": 3.0762154810841364,
+      "id": -575484001,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -1244,6 +1221,29 @@
         ],
         [
           1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": -282298032,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
           -1,
           -1
         ],
@@ -1254,19 +1254,19 @@
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": -679436380,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": -549949251,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          -1,
+          1,
           -1,
           -1
         ],
         [
-          1,
+          -1,
           -1,
           -1
         ],
@@ -1276,21 +1276,16 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1277038486,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -937613496,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
+          0,
           -1
         ],
         [
@@ -1299,49 +1294,54 @@
           -1
         ],
         [
+          1,
+          1,
+          -1
+        ],
+        [
           0,
-          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.2499997615814209,
-      "expectedMessages": 5.999988555908203,
-      "id": -693407782,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9850499992519777,
+      "expectedMessages": 3.045685276875,
+      "id": 1450812979,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
           0,
           -1
         ],
         [
-          0,
+          1,
           0,
           -1
         ],
         [
           0,
           -1,
+          -1
+        ],
+        [
+          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -1291009888,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9705396925861932,
+      "expectedMessages": 3.00082072441797,
+      "id": 1063148734,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -1356,20 +1356,20 @@
         ],
         [
           0,
-          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": -605254778,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9800997496040399,
+      "expectedMessages": 3.0303795441610593,
+      "id": 795497515,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -1384,53 +1384,20 @@
         ],
         [
           0,
-          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": -1953890064,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": 1088683484,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
           0,
           0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -344791218,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
           -1
         ],
         [
@@ -1439,59 +1406,8 @@
           -1
         ],
         [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": 340963892,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
           1,
           1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1007671394,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
           -1
         ],
         [
@@ -1500,15 +1416,20 @@
           -1
         ]
       ],
-      "probability": 0.2499997615814209,
-      "expectedMessages": 5.999990463256836,
-      "id": -256638214,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9850249504786329,
+      "expectedMessages": 3.045607927579371,
+      "id": 1881349166,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          -1,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
           -1,
           -1
         ],
@@ -1518,418 +1439,49 @@
           -1
         ],
         [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
+          1,
+          1,
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": -1605273500,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9948739957002172,
+      "expectedMessages": 3.0760601918976755,
+      "id": 1613697947,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          0,
+          0,
+          -1
+        ],
+        [
           -1,
           -1,
           -1
         ],
         [
           1,
-          -1,
+          0,
           -1
         ],
         [
           1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -919518390,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": 1906883916,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
           0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.2499994689699907,
-      "expectedMessages": 5.999986935444284,
-      "id": -816229365,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333231311941103,
-      "expectedMessages": 7.999975251757975,
-      "id": -130474255,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -1479109541,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.33333245453553106,
-      "expectedMessages": 7.999978591888151,
-      "id": -728076361,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.25,
-      "expectedMessages": 6.0,
-      "id": -2076711647,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1390956537,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.3333322470795112,
-      "expectedMessages": 7.999973538118485,
-      "id": 218142309,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -1130492977,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": -444737867,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -1042339973,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.33333211276270336,
-      "expectedMessages": 7.999970391525324,
-      "id": 70244997,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.2499995960509409,
-      "expectedMessages": 5.999990061926642,
-      "id": 756000107,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -592635179,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
           -1
         ],
         [
@@ -1948,16 +1500,16 @@
           -1
         ]
       ],
-      "probability": 0.33333245453553106,
-      "expectedMessages": 7.999978591888151,
-      "id": 158398001,
-      "epochTimestamp": 1644362712779
+      "probability": 0.98007499019925,
+      "expectedMessages": 3.03030301,
+      "id": 1226033702,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -1976,25 +1528,25 @@
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": -1190237285,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": 1519219671,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
+          0,
           -1
         ],
         [
           1,
+          -1,
+          -1
+        ],
+        [
+          -1,
           -1,
           -1
         ],
@@ -2004,13 +1556,46 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -504482175,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 1251568452,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.984950004352282,
+      "expectedMessages": 3.0453760530822294,
+      "id": 1308193126,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
         [
           1,
           -1,
@@ -2022,8 +1607,143 @@
           -1
         ],
         [
-          1,
           0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949497435870732,
+      "expectedMessages": 3.0762943976405173,
+      "id": 1040541907,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": 1333727876,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9801485107448332,
+      "expectedMessages": 3.0305303089923807,
+      "id": 652877662,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.97515,
+      "expectedMessages": 3.015075376884422,
+      "id": 946063631,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 678412412,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
           -1
         ],
         [
@@ -2032,128 +1752,16 @@
           -1
         ]
       ],
-      "probability": 0.3333322470795112,
-      "expectedMessages": 7.999973538118485,
-      "id": 1104616671,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -244018615,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 441736495,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -155865611,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949241896247245,
+      "expectedMessages": 3.0762154810841364,
+      "id": 1471078094,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
           0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999968492440252,
-      "expectedMessages": 11.999924002717016,
-      "id": 633178524,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
           -1
         ],
         [
@@ -2172,25 +1780,25 @@
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -715456762,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": 1764264063,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
+          0,
           -1
         ],
         [
           1,
+          -1,
+          -1
+        ],
+        [
+          -1,
           -1,
           -1
         ],
@@ -2201,24 +1809,24 @@
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": -29701652,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": 1496612844,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
+          0,
           -1
         ],
         [
           1,
+          -1,
+          -1
+        ],
+        [
+          -1,
           -1,
           -1
         ],
@@ -2228,10 +1836,66 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -627303758,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 1108948599,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.985099254202327,
+      "expectedMessages": 3.045837518100426,
+      "id": 604074307,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949489783992436,
+      "expectedMessages": 3.076292031747657,
+      "id": 336423088,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -2242,7 +1906,119 @@
         ],
         [
           1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": 629609057,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
           -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9801485107448332,
+      "expectedMessages": 3.0305303089923807,
+      "id": -51241157,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": 241944812,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -25706407,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
           -1
         ],
         [
@@ -2256,21 +2032,16 @@
           -1
         ]
       ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 318914912,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949241896247245,
+      "expectedMessages": 3.0762154810841364,
+      "id": 766959275,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          1,
+          -1,
+          -1,
           -1
         ],
         [
@@ -2279,8 +2050,8 @@
           -1
         ],
         [
-          0,
-          0,
+          1,
+          1,
           -1
         ],
         [
@@ -2289,175 +2060,10 @@
           -1
         ]
       ],
-      "probability": 0.33333211276270336,
-      "expectedMessages": 7.999970391525324,
-      "id": 304943510,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.33333231311941103,
-      "expectedMessages": 7.999975251757975,
-      "id": 990698620,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -357936666,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.33333245453553106,
-      "expectedMessages": 7.999978591888151,
-      "id": 393096514,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999993324279785,
-      "id": -955538772,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -269783662,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": 1060145244,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
@@ -2467,116 +2073,40 @@
           -1
         ],
         [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.3333322470795112,
-      "expectedMessages": 7.999973538118485,
-      "id": 1339315184,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
           -1,
           -1,
           -1
         ],
         [
           1,
-          1,
-          -1
-        ],
-        [
-          1,
           0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -9320102,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
           -1
         ],
         [
           1,
           1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
           -1
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 676435008,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": 792494025,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
+          1,
+          -1,
+          -1
+        ],
+        [
           -1,
           -1,
           -1
         ],
         [
           1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
           0,
           -1
         ],
@@ -2586,19 +2116,14 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 78832902,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 404829780,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
           1,
           -1,
           -1
@@ -2610,28 +2135,23 @@
         ],
         [
           0,
-          0,
+          -1,
           -1
         ],
         [
           0,
-          -1,
+          1,
           -1
         ]
       ],
-      "probability": 0.4999968492440252,
-      "expectedMessages": 11.999924002717016,
-      "id": 867877037,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949999935293292,
+      "expectedMessages": 3.0764497093979353,
+      "id": 193803235,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
           -1,
           -1,
           -1
@@ -2643,34 +2163,29 @@
         ],
         [
           0,
-          0,
+          -1,
           -1
         ],
         [
           0,
-          -1,
+          1,
           -1
         ]
       ],
-      "probability": 0.33333301544189453,
-      "expectedMessages": 7.999992370605469,
-      "id": -480758249,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": 486989204,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
           1,
-          -1
-        ],
-        [
-          -1,
           -1,
           -1
         ],
         [
-          1,
+          -1,
           -1,
           -1
         ],
@@ -2681,260 +2196,52 @@
         ],
         [
           0,
-          0,
+          1,
           -1
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 204996861,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": 219337985,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
           1,
           -1,
           -1
         ],
         [
-          0,
-          0,
+          -1,
+          -1,
           -1
         ],
         [
           0,
           -1,
+          -1
+        ],
+        [
+          0,
+          1,
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": -392605245,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -168326260,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
-          -1,
-          -1,
-          -1
-        ],
-        [
           1,
           -1,
           -1
         ],
         [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
           -1,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 553613425,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999968492440252,
-      "expectedMessages": 11.999924002717016,
-      "id": 1754351399,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 405716113,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 1091471223,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 493869117,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 1440087787,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
           -1,
           -1
         ],
@@ -2950,15 +2257,48 @@
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 968649640,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": 649874172,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
+          0,
+          -1
+        ],
+        [
           1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.985099254202327,
+      "expectedMessages": 3.045837518100426,
+      "id": -1644330894,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
           -1
         ],
         [
@@ -2968,7 +2308,68 @@
         ],
         [
           1,
+          0,
+          -1
+        ],
+        [
           1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949497435870732,
+      "expectedMessages": 3.0762943976405173,
+      "id": -1911982113,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": -1618796144,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
           -1
         ],
         [
@@ -2978,7 +2379,106 @@
         ],
         [
           0,
+          -1,
+          -1
+        ],
+        [
           0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9801485107448332,
+      "expectedMessages": 3.0305303089923807,
+      "id": 1995320938,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9752962725,
+      "expectedMessages": 3.015527683417085,
+      "id": -2006460389,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 2020855688,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
           -1
         ],
         [
@@ -2987,16 +2487,16 @@
           -1
         ]
       ],
-      "probability": 0.4999968492440252,
-      "expectedMessages": 11.999924002717016,
-      "id": 1989049912,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9949241896247245,
+      "expectedMessages": 3.0762154810841364,
+      "id": -1481445926,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
-          1,
+          0,
           -1
         ],
         [
@@ -3006,17 +2506,12 @@
         ],
         [
           1,
-          1,
-          -1
-        ],
-        [
-          1,
           0,
           -1
         ],
         [
-          0,
-          0,
+          1,
+          1,
           -1
         ],
         [
@@ -3025,16 +2520,21 @@
           -1
         ]
       ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 640414626,
-      "epochTimestamp": 1644362712779
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": -1188259957,
+      "epochTimestamp": 1776115258699
     },
     {
       "backwardTransitions": [
         [
           0,
+          0,
+          -1
+        ],
+        [
           1,
+          -1,
           -1
         ],
         [
@@ -3044,224 +2544,724 @@
         ],
         [
           1,
-          -1,
+          0,
           -1
         ],
         [
           1,
           1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 1326169736,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 0.4999990463256836,
-      "expectedMessages": 11.999969482421875,
-      "id": 728567630,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 1674786300,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 1203348153,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
-          -1
-        ]
-      ],
-      "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": 2089822515,
-      "epochTimestamp": 1644362712779
-    },
-    {
-      "backwardTransitions": [
-        [
-          0,
-          1,
-          -1
-        ],
-        [
-          -1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          -1,
-          -1
-        ],
-        [
-          1,
-          1,
-          -1
-        ],
-        [
-          1,
-          0,
-          -1
-        ],
-        [
-          0,
-          0,
-          -1
-        ],
-        [
-          0,
-          -1,
           -1
         ]
       ],
       "probability": 1.0,
-      "expectedMessages": 23.99982489928296,
-      "id": -1970446268,
-      "epochTimestamp": 1644362712779
+      "expectedMessages": 3.0919090686339907,
+      "id": -1455911176,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -1843575421,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949999935293292,
+      "expectedMessages": 3.0764497093979353,
+      "id": -2054601966,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9898492133972356,
+      "expectedMessages": 3.0605240604667303,
+      "id": -1761415997,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -2029067216,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 1878235835,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -1598531029,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949999935293292,
+      "expectedMessages": 3.0764497093979353,
+      "id": 1536246511,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": 1829432480,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": 1561781261,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": 1174117016,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": 1992317448,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": 1419161408,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9949999935293292,
+      "expectedMessages": 3.0764497093979353,
+      "id": -712158690,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9899999498812498,
+      "expectedMessages": 3.060990177135678,
+      "id": -418972721,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -686623940,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 0.9849990149999999,
+      "expectedMessages": 3.0455296482412058,
+      "id": -1074288185,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -256087753,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -829243793,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": -1533362612,
+      "epochTimestamp": 1776115258699
+    },
+    {
+      "backwardTransitions": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "probability": 1.0,
+      "expectedMessages": 3.0919090686339907,
+      "id": 513199483,
+      "epochTimestamp": 1776115258699
     }
   ],
   "specification": [

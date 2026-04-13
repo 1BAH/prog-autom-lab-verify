@@ -1,4 +1,5 @@
 package repositories.model;
+
 import java.util.*;
 
 public class ModelCheckResult {
@@ -9,14 +10,6 @@ public class ModelCheckResult {
     private int id;
     private long epochTimestamp;
 
-    public ModelCheckResult(){
-
-    }
-
-    public ModelCheckResult(List<String> organizations){
-        this.organizations = organizations;
-    }
-
     public double getExpectedMessages() {
         return expectedMessages;
     }
@@ -25,7 +18,7 @@ public class ModelCheckResult {
         return probability;
     }
 
-    public Set<int[]>  getBackwardTransitions() {
+    public Set<int[]> getBackwardTransitions() {
         return backwardTransitions;
     }
 
@@ -37,7 +30,7 @@ public class ModelCheckResult {
         return epochTimestamp;
     }
 
-    public void setBackwardTransitions(Set<int[]>  backwardTransitions) {
+    public void setBackwardTransitions(Set<int[]> backwardTransitions) {
         this.backwardTransitions = backwardTransitions;
     }
 
@@ -61,9 +54,9 @@ public class ModelCheckResult {
     public String toString() {
         StringBuilder backwards = new StringBuilder();
         backwards.append("[");
-        backwardTransitions.forEach(bl-> {
+        backwardTransitions.forEach(bl -> {
             backwards.append("{");
-            Arrays.stream(bl).forEach(b->{
+            Arrays.stream(bl).forEach(b -> {
                 backwards.append(b);
                 backwards.append(" ");
             });

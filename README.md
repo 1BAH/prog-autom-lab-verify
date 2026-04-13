@@ -1,24 +1,22 @@
-# consensus-scheduler
+# Отчет
 
-The tool reads analyzation result that produced consensus-analyzer, and based on the scheduling strategy sends a
-transaction for confirmation. As results file can contain multiple models, one needs to choose one for sending a
-transaction. Scheduler strategy uses different models choice:
+> Когда разбирался с шедулером я порефакторил его код (см [TransactionModel.java](./src/main/java/services/TransactionModel.java))
+> 
+> Также там реализовал TODO для поисков моделей
 
-* model with a minimal number of expected messages
-* model with a max probability of confirmation
-* model specified by id
-* model specified by probability/expected messages pair
+График:
+![g](./graph.png)
 
-A user shall implement SenderService interface. There shall be a logic for sending transaction, and scheduler
-properties. Then, provider SenderService to SendingConfirmationService and choose the method to send based on scheduler
-strategy. One can find examples in SendingConfirmationServiceImplTest.
+Однако для лучше понимая его устройства есть вариант для значений (0.9-0.8-0.7-0.6):
+![g](./graph-better.png)
 
-As an output SendingConfirmationService writes a log with sending transaction history and returns a boolean value.
-Return value indicates a success of a transaction confirmation.
+График имеет вид множества лучей. Каждый луч -- это один из выполняющих наборов исходной ДНФ, выроятность же по каждому лучу падает из-за обратных ребер, который позволяют отойти на предыдущий момент времени и заново пересчитать (это увеличит число повторов сообщий и также понизит вероятность)
 
-TODO:
+Выбрана была модель с максимальной вероятностью и после с минимальным числом сообщений (-263418846), для которого число сообщений как раз ~4. (Сначала хотим добиться максимальной вероятности, а после минимизировать число сообщений)
 
-* timeout for sending: if the message was sent some number of times to the same org, then go further
-* waiting time for backward transitions
-* take the closest number to given probability message pair
-* make an example with hyperledger
+Спецификация: [multi.yml](./multi.yml)
+
+Логи: [runTest.log](./src/test/resources/runTest.log) -- старое АПИ, [runTestNew.log](./src/test/resources/runTestNew.log) -- мое АПИ
+
+---
+Калинин Иван

@@ -1,8 +1,12 @@
 package services;
 
 public interface SendingConfirmationService {
-    boolean sendForConfirmationCustomValues(SenderService senderService, String analyticsPath,
-                                            double probability, double messages);
+    boolean sendForConfirmationCustomValues(
+            SenderService senderService,
+            String analyticsPath,
+            double probability,
+            double messages
+    );
 
     boolean sendForConfirmationCustomId(SenderService senderService, String analyticsPath, int modelId);
 

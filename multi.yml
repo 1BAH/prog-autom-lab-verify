@@ -1,0 +1,19 @@
+Organizations:
+  -
+    Name: o1
+    Pr: 0.99
+  -
+    Name: o2
+    Pr: 0.98
+  -
+    Name: o3
+    Pr: 0.97
+  -
+    Name: o4
+    Pr: 0.96
+
+
+Policies:
+  Endorsement:
+    Type: Signature
+    Rule: "o1 & o3 | o1 & o2 | o4"

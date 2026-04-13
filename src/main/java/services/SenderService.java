@@ -1,7 +1,6 @@
 package services;
 
 public interface SenderService {
-
     /**
      *
      * @param orgName to which one sends request for a transaction

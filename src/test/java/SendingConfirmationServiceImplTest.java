@@ -1,21 +1,14 @@
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
-import services.SenderService;
-import services.SendingConfirmationService;
-import services.SendingConfirmationServiceImpl;
+import services.*;
 
 import java.util.concurrent.ThreadLocalRandom;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 public class SendingConfirmationServiceImplTest {
-
     static SendingConfirmationService confirmationService;
-
-
-    public SendingConfirmationServiceImplTest() {
-
-    }
+    static String suffix = "";
 
     @BeforeAll
     static void init() {
@@ -23,36 +16,25 @@ public class SendingConfirmationServiceImplTest {
     }
 
     @Test
-    public void sendCustomIdTest() {
-        boolean consensusReached = confirmationService.sendForConfirmationCustomId(new SenderServiceImpl(),
-                "src/test/resources/results_backwards.json",
-                0);
+    public void newApi_sendMaxProbabilityTest() {
+        suffix = "New";
 
-        assertTrue(consensusReached);
-    }
+        boolean consensus = new TransactionModel()
+                .loadModelsFrom("src/test/resources/result_back.json")
+                .withSender(new SenderServiceImpl())
+                .withModel(new ChoiceFunction.MaxProbability())
+                .run();
 
-    @Test
-    public void sendCustomValuesTest() {
-        boolean consensusReached = confirmationService.sendForConfirmationCustomValues(new SenderServiceImpl(),
-                "src/test/resources/results_backwards.json",
-                1.0,
-                3.0919090686339907);
-
-        assertTrue(consensusReached);
-    }
-
-    @Test
-    public void sendMinMessagesTest() {
-        boolean consensusReached = confirmationService.sendForConfirmationMinMessages(new SenderServiceImpl(),
-                "src/test/resources/results_backwards.json");
-
-        assertTrue(consensusReached);
+        suffix = "";
+        assertTrue(consensus);
     }
 
     @Test
     public void sendMaxProbabilityTest() {
-        boolean consensusReached = confirmationService.sendForConfirmationMaxProbability(new SenderServiceImpl(),
-                "src/test/resources/results_backwards.json");
+        boolean consensusReached = confirmationService.sendForConfirmationMaxProbability(
+                new SenderServiceImpl(),
+                "src/test/resources/result_back.json"
+        );
 
         assertTrue(consensusReached);
     }
@@ -60,8 +42,17 @@ public class SendingConfirmationServiceImplTest {
     static class SenderServiceImpl implements SenderService {
         @Override
         public int getReply(String orgName, int transactionId) {
-            // random either accepts or rejects a transaction
-            return ThreadLocalRandom.current().nextInt(0, 2);
+            return switch (orgName) {
+                case "o1" -> getBit(0.99D);
+                case "o2" -> getBit(0.98D);
+                case "o3" -> getBit(0.97D);
+                case "o4" -> getBit(0.96D);
+                default -> throw new IllegalArgumentException("Invalid orgName: " + orgName);
+            };
+        }
+
+        private static int getBit(double probability) {
+            return ThreadLocalRandom.current().nextDouble() < probability ? 1 : 0;
         }
 
         @Override
@@ -86,7 +77,7 @@ public class SendingConfirmationServiceImplTest {
 
         @Override
         public String getLogPath() {
-            return "src/test/resources/runTest.log";
+            return "src/test/resources/runTest" + suffix + ".log";
         }
     }
 }

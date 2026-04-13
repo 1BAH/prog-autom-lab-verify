@@ -18,25 +18,27 @@ import java.util.logging.Logger;
 import java.util.logging.SimpleFormatter;
 import java.util.stream.IntStream;
 
+import static java.util.Comparator.comparing;
+
 public class SendingConfirmationServiceImpl implements SendingConfirmationService {
     List<String> cashedOrganizations;
-
     Logger logger = Logger.getLogger("SchedulerLog");
     FileHandler fh;
 
-
     public SendingConfirmationServiceImpl() {
-
     }
 
     @Override
-    public boolean sendForConfirmationCustomValues(SenderService senderService, String analyticsPath,
-                                                   double probability, double messages) {
+    public boolean sendForConfirmationCustomValues(
+            SenderService senderService,
+            String analyticsPath,
+            double probability,
+            double messages
+    ) {
         ObjectMapper objectMapper = new ObjectMapper();
 
         try {
-            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath),
-                    ModelCheckerResultWrapper.class);
+            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath), ModelCheckerResultWrapper.class);
 
             // TODO: if such element is not present, find the closest one
             ModelCheckResult result = modelCheckerResultWrapper.getModelCheckResultList().stream()
@@ -57,8 +59,7 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
         ObjectMapper objectMapper = new ObjectMapper();
 
         try {
-            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath),
-                    ModelCheckerResultWrapper.class);
+            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath), ModelCheckerResultWrapper.class);
 
             ModelCheckResult result = modelCheckerResultWrapper.getModelCheckResultList().stream()
                     .filter(r -> r.getId() == modelId)
@@ -78,12 +79,11 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
         ObjectMapper objectMapper = new ObjectMapper();
 
         try {
-            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath),
-                    ModelCheckerResultWrapper.class);
+            ModelCheckerResultWrapper modelCheckerResultWrapper = objectMapper.readValue(new File(analyticsPath), ModelCheckerResultWrapper.class);
 
             // TODO: if multiple results, then get with max probability
             ModelCheckResult result = modelCheckerResultWrapper.getModelCheckResultList().stream()
-                    .min(Comparator.comparing(ModelCheckResult::getExpectedMessages))
+                    .min(comparing(ModelCheckResult::getExpectedMessages))
                     .orElseThrow();
 
             return sendForConfirmation(senderService, result, modelCheckerResultWrapper, senderService.getLogPath());
@@ -104,7 +104,7 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
 
             // TODO: if multiple results, then get with min messages
             ModelCheckResult result = modelCheckerResultWrapper.getModelCheckResultList().stream()
-                    .max(Comparator.comparing(ModelCheckResult::getProbability))
+                    .max(comparing(ModelCheckResult::getProbability))
                     .orElseThrow();
 
             return sendForConfirmation(senderService, result, modelCheckerResultWrapper, senderService.getLogPath());
@@ -115,9 +115,12 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
         return false;
     }
 
-    private boolean sendForConfirmation(SenderService senderService, ModelCheckResult result,
-                                        ModelCheckerResultWrapper modelCheckerResultWrapper, String logPath)
-            throws IOException {
+    private boolean sendForConfirmation(
+            SenderService senderService,
+            ModelCheckResult result,
+            ModelCheckerResultWrapper modelCheckerResultWrapper,
+            String logPath
+    ) throws IOException {
         fh = new FileHandler(logPath);
         logger.addHandler(fh);
         logger.setUseParentHandlers(false);
@@ -169,10 +172,14 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
         if (specOpt.isPresent()) {
             logger.info(String.format("Consensus is reached with %d messages", messagesCnt + 1));
             return true;
-        } else if (messagesCnt == senderService.getMaxRequestTotalNum()) {
+        }
+
+        if (messagesCnt == senderService.getMaxRequestTotalNum()) {
             logger.warning("Max number of messages was sent. Consensus is not reached.");
             return false;
-        } else if (backwardsOpt.isPresent() && reply != 1) {
+        }
+
+        if (backwardsOpt.isPresent() && reply != 1) {
             int[] initialResponses = IntStream.generate(() -> -1)
                     .limit(cashedOrganizations.size())
                     .toArray();
@@ -181,13 +188,22 @@ public class SendingConfirmationServiceImpl implements SendingConfirmationServic
 
             return sendForConfirmationToOrganization(senderService, this.cashedOrganizations, initialResponses, 0,
                     messagesCnt + 1, spec, backwards, numberOfRequestsPerOrganization);
-        } else if (IntStream.of(responses).noneMatch(x -> x == -1)) {
+        }
+
+        if (IntStream.of(responses).noneMatch(x -> x == -1)) {
             // reached the end of the tree
             return false;
-        } else {
-            organizations.remove(orgToSend);
-            return sendForConfirmationToOrganization(senderService, organizations, responses, responseIndex + 1,
-                    messagesCnt + 1, spec, backwards, numberOfRequestsPerOrganization);
         }
+        organizations.remove(orgToSend);
+        return sendForConfirmationToOrganization(
+                senderService,
+                organizations,
+                responses,
+                responseIndex + 1,
+                messagesCnt + 1,
+                spec,
+                backwards,
+                numberOfRequestsPerOrganization
+        );
     }
 }

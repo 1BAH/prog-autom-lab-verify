@@ -7,10 +7,7 @@ public class ModelCheckerResultWrapper {
     Set<int[]> specification;
     List<String> organizations;
 
-    public ModelCheckerResultWrapper(){
-    }
-
-    public Set<int[]>  getSpecification() {
+    public Set<int[]> getSpecification() {
         return specification;
     }
 
